@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Health Hub</title>
+  <link rel="stylesheet" href="finalproject.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css"/>
+</head>
+
+<body>
+  <header>
+  <h1>Health Hub</h1>
+
+
+  <nav class="nav-menu">
+ 
+  <div class="dropdown"> 
+  <button class="dropbtn">Recipes </button> 
+  <div class="dropdown-content">
+  <a href="chicken-curry.html" class="recipe-card">Chicken</a>
+  <a href="keto-beef-stroganoff.html" class="recipe-card">Meats</a>
+  <a href="#">Veggie</a>
+  <a href="cream-mushroom-soup.html" class="recipe-card">Soups</a>
+  <a href="feta-chickpea-salad.html" class="recipe-card">Salads</a>
+  </div>
+  </div>
+
+  <div class="dropdown">
+   <button class="dropbtn">Diets</button>
+   <div class="dropdown-content">
+    <a href="keto-diet.html" class="diet-card">Keto</a>
+    <a href="carnivore-diet.html" class="diet-card">Carnivore</a>
+    <a href="#">Mediterranean</a>
+    </div>
+  </div>
+   
+  <div class="dropdown">
+    <button class="dropbtn">Exercise</button>
+    <div class="dropdown-content">
+      <a href="#">Cardio</a>
+      <a href="#">Yoga</a>
+      <a href="#">Strength</a>
+    </div>
+  </div>
+
+    <div class="dropdown">
+      <button class="dropbtn">Daily Micro-Habits</button>
+      <div class="dropdown-content">
+       <a href="#">Salt Swap</a>
+       <a href="#">No Late Snacking</a>
+       <a href="#">Brain Dump</a>
+      </div>
+    </div>
+     
+     </nav>
+</header>
+
+<main>
+  <h2>Appetizers & Dishes</h2>
+  <div class="image-grid">
+    <div class="grid-card large-card">
+    <a href="chicken-curry.html">
+    <img src="https://images.pexels.com/photos/674574/pexels-photo-674574.jpeg" alt="Chicken Curry">
+     <div class="text">Chicken Curry</div>
+     </a>
+   </div>
+
+   <div class="grid-card small-card">
+    <a href="cream-mushroom-soup.html" class="recipe-card">
+  <img src="https://images.pexels.com/photos/8738017/pexels-photo-8738017.jpeg" alt="Soup">
+    <div class="text">Soups</div>
+    </a>
+   </div>
+
+   <div class="grid-card small-card" >
+    <a href="feta-chickpea-salad.html" class="recipe-card">
+  <img src="https://images.pexels.com/photos/257816/pexels-photo-257816.jpeg" alt="Salads">
+    <div class="text">Salads</div>
+    </a>
+    </div>
+
+    <section>
+    <h2>Diets</h2>
+    <div class="container">
+      <div class="splide" id="image-slider">
+    <div class="splide__track">
+    <ul class="splide__list">
+
+    <li class="splide__slide">
+      <div class="diet-images">
+        <a href="keto-diet.html" class="diet-card">
+  <img src="https://images.pexels.com/photos/33009977/pexels-photo-33009977.jpeg" alt="Keto Diet" class="image-one">
+    <div class="image-title">Keto Diet</div>
+    </a>
+   </div>
+   </li>
+
+   <li class="splide__slide">
+   <div class="diet-images">
+    <a href="carnivore-diet.html" class="diet-card">
+  <img src="https://images.pexels.com/photos/13749940/pexels-photo-13749940.jpeg" alt="Carnivore Diet" class="image-two">
+    <div class="image-title">Carnivore Diet</div>
+    </a>
+    </div>
+   </li>
+   </ul>
+    </div>
+      </div>
+
+<section class="tips-section">
+   <h3>Today's Tips</h3>
+
+   <ul>
+  <li>
+    <details>
+    <summary>Salt Swap</summary>
+   <p>Excess sodium intake causes fluid retention and increases extracellular fluid volume, raising arterial blood pressure. Replacing salt with herbs cuts sodium while introducing polyphenols. This shift restores the critical sodium-potassium pump balance, reducing stress on vessel walls and protecting kidney health.</p>
+  </details>
+  </li>
+
+  <li>
+    <details>
+    <summary>No Late Snacking</summary>
+      <p>Digestion requires significant blood flow and metabolic energy, which conflicts with nighttime cellular repair processes. Eating late elevates core body temperature and forces insulin secretion when the body is naturally insulin resistant. Stopping food intake three hours before bed prevents acid reflux and ensures undisturbed human growth hormone secretion.</p>
+    </details>
+  </li>
+
+  <li>
+    <details>
+    <summary>Brain Dump</summary>
+      <p>Writing down future tasks offloads working memory from the prefrontal cortex, reducing cognitive load and physiological arousal. This process converts abstract, circular worries into structured, linear data. By externalizing stress, the brain stops firing cortisol-driven reminders, letting the central nervous system transition smoothly into a restful state.</p>
+    </details>
+  </li>
+</ul>
+</section>
+</div>
+ </section>
+</main>
+
+<footer>
+  
+  <p>Would you like to get our healthy recipes delivered weekly?</p>
+
+  <form>
+  <label for="email">Subscribe: </label>
+   <input type="email"
+   id="email"
+   name="email"
+   placeholder="your.email@example.com"
+    required>
+  <button type="submit">Send</button>
+  </form>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"></script>
+
+<script>
+  new Splide('#image-slider', {
+    type: 'loop',
+    autoplay: true,
+    interval: 3000,
+  }).mount();
+</script>
+</body>
+</html>
